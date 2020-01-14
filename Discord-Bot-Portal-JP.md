@@ -1,12 +1,14 @@
 Discord Bot 利用者/開発者のための情報共有コミュニティです。  
 https://discord.gg/FWw6VqQ
 
-# INFORMATION
+# チャンネル構成
 
-# CHAT
+## INFORMATION
 
-# ISSUES
+## CHAT
 
-# OPEN-ISSUES
+## ISSUES
 
-# CLOSED-ISSUES
+## OPEN-ISSUES
+
+## CLOSED-ISSUES
